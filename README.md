@@ -1,10 +1,19 @@
 # Market Price Tracker
 
-A web app that lets farmers record, view, and compare crop prices across local
-markets. Built with **React + Vite** on the frontend, **Node.js + Express** on
-the backend, and **MongoDB** for storage.
+**Market Price Tracker** is a full-stack web application designed to give
+farmers visibility into crop prices across local markets. Users can log in,
+add and manage their own price records, and explore the data through
+filterable tables, per-crop analytics, 30-day trend visualizations, and a
+7-day forecast with a 95% confidence band powered by linear regression.
+A threshold-based alerts system notifies users when prices cross
+configurable bounds.
 
-CSE5531 — Web Design Concepts — MSA University, Spring 2026
+The stack is **React + Vite + Tailwind + Chart.js** on the frontend,
+**Node.js + Express + Mongoose** on the backend, and **MongoDB** for
+persistence. Authentication uses JWT with bcrypt-hashed passwords, and the
+entire system spins up with a single `docker compose up --build`. Built as
+the CSE5531 — Web Design Concepts course project at MSA University,
+Spring 2026.
 
 ---
 
